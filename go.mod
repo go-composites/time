@@ -6,8 +6,8 @@ require (
 	github.com/go-composites/error v0.0.0-20261221005537-a63d09d9f61a
 	github.com/go-composites/result v0.0.0-20261223015924-82d5df1de867
 	github.com/go-datetime/dates v0.2.0
-	github.com/onsi/ginkgo/v2 v2.40.2
-	github.com/onsi/gomega v1.47.4
+	github.com/onsi/ginkgo/v2 v2.40.3
+	github.com/onsi/gomega v1.47.5
 )
 
 require (
